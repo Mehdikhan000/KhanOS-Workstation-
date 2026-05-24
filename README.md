@@ -27,7 +27,7 @@ KhanOS Workstation: The Digital Factory
 
 ​KhanOS is a complex ecosystem consisting of two distinct and complementary systems:
 
-​Feudal (Castle): A 936 MB "armored" system designed for extreme security, isolation and anonymity.
+​Feodal (Castle): A 936 MB "armored" system designed for extreme security, isolation and anonymity.
 
 ​Workstation (Factory): A 1.05 GB "worker" system designed for creative work, engineering and everyday productivity.
 
