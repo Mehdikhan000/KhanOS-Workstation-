@@ -45,4 +45,5 @@ This system also works with UEFI because it is ARM.
 
 ​Designed in Azerbaijan | Lead Architect: Mehdikhan
 
+#contact - kmailhan@atomicmail.io
  
